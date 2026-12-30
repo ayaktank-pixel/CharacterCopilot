@@ -1,0 +1,18 @@
+ Character Co-Pilot v0.1.0
+
+A 100% local, zero-API-key desktop companion where you create any character you want (from scratch, a `.txt`/`.md` file, or a Wiki URL) and hang out while it watches your screen, hears you, and talks back in character.
+
+> Built with Electron + React + Ollama *(vibecoded for friends to test—feedback welcome!)*.
+
+ How to Use
+1. Install **[Ollama](https://ollama.com/)** and keep it running.
+2. Open PowerShell and pull a lightweight vision model:
+   ```powershell
+   ollama pull gemma4:e2b
+   ```
+   *(Other options: `qwen2.5vl:3b` for sharper screen reading, `qwen3.5:4b`, or `moondream` for very low-end laptops.)*
+3. Download **`CharacterCoPilot.exe`** below and double-click it.
+4. Create your first character, click **Go Live**, and turn on **Share Screen** / **Mic**!
+
+Laptop / iGPU Tips
+- Keep **Auto-Watch** off on i5/iGPU laptops and use **React Now** or normal chat for faster replies.
